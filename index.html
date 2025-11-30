@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>DOM Assignment</title>
+</head>
+<body>
+
+    <h1 id="mainHeading">Original Heading</h1>
+
+    <p>Paragraph 1</p>
+    <p>Paragraph 2</p>
+    <p>Paragraph 3</p>
+
+    <div class="container">
+        First container div
+    </div>
+
+    <div class="container">
+        Second container div
+    </div>
+
+    <script>
+        let heading = document.getElementById("mainHeading");
+        heading.innerText = "Welcome to the DOM World!";
+
+        let paragraphs = document.getElementsByTagName("p");
+        for (let i = 0; i < paragraphs.length; i++) {
+            paragraphs[i].style.color = "blue";
+        }
+
+        let firstContainer = document.querySelector(".container");
+        firstContainer.style.backgroundColor = "yellow";
+    </script>
+
+</body>
+</html>
